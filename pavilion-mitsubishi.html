@@ -265,7 +265,7 @@ html.locked,html.locked body{overflow:hidden}
 .pv-card.soon:hover{transform:none;box-shadow:0 8px 24px rgba(12,60,38,.08)}
 .pv-card .badge{display:inline-block;margin-top:.6rem;font-size:.72rem;font-weight:700;padding:.2rem .7rem;border-radius:99px;background:rgba(14,122,62,.12);color:var(--green-d)}
 @media(max-width:768px){
-  .pv-hero{display:block;min-height:0}
+  .pv-hero{display:block;min-height:0;aspect-ratio:auto!important}
   .pv-hero picture{position:static;inset:auto}
   .pv-hero img{position:static;width:100%;height:auto;object-fit:contain}
   .pv-hero::after{display:none}
@@ -338,8 +338,8 @@ html.locked,html.locked body{overflow:hidden}
   <a href="index.html#news">最新情報</a>
 </div>
 <main id="top">
-<section class="pv-hero">
-  <picture><source media="(max-width:768px)" srcset="img/pavilions/mitsubishi-hero-m.jpg"><img src="img/pavilions/mitsubishi-exterior.jpg" alt="三菱みんなの未来館の外観パース。木の格子の外壁と緑に囲まれた入口"></picture>
+<section class="pv-hero" style="aspect-ratio:2.2/1;min-height:0">
+  <picture><source media="(max-width:768px)" srcset="img/pavilions/mitsubishi-hero-m.jpg"><img src="img/pavilions/mitsubishi-exterior-w.jpg" alt="三菱みんなの未来館の外観パース。木の格子の外壁と緑に囲まれた入口"></picture>
   <div class="in">
     <span class="tag">パビリオン紹介</span>
     <h1>三菱みんなの未来館</h1>
