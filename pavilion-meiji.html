@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORAGA VILLAGE 未来のふるさと | GREEN×EXPO 2027 パビリオン紹介 | アンカツ＋</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="GREEN×EXPO 2027 に出展される明治グループ「ORAGA VILLAGE 未来のふるさと」の見どころを紹介します。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0e7a3e; --green-d:#095c2e; --lime:#c6dc2b; --sky:#4aa8e8; --sky-l:#dff1fc;
+  --text:#17332a; --muted:#566b62; --paper:#f6faf2; --card:#fff;
+  --grad:linear-gradient(100deg,#2bb3e8,#38b24d 50%,#f3d93a);
+  --head:'Zen Maru Gothic','Noto Sans JP',sans-serif; --sans:'Noto Sans JP',sans-serif;
+  --hh:72px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hh)}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);line-height:1.8;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+
+/* ===== header ===== */
+.hd{position:sticky;top:0;z-index:50;height:var(--hh);background:rgba(255,255,255,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(14,122,62,.12)}
+.hd-in{max-width:1240px;margin:0 auto;height:100%;padding:0 1.5rem;display:flex;align-items:center;gap:1.5rem}
+.hd-logo img{height:48px;width:auto}
+.nav{display:flex;gap:1.6rem;margin-left:auto;font-weight:700;font-size:.92rem;color:#14405a}
+.nav a{padding:.3rem 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+.nav a:hover{border-color:var(--green);color:var(--green)}
+.brand{font-family:var(--head);font-weight:900;font-size:1.7rem;letter-spacing:.02em;color:#111;white-space:nowrap}
+.brand b{color:var(--green)}
+.hd-menu{display:none;width:40px;height:40px;border:0;background:none;cursor:pointer;margin-left:.35rem;padding:0;place-items:center}
+.hd-menu span{display:block;width:22px;height:2px;background:#123a2a;border-radius:2px;margin:2.6px 0;transition:transform .2s,opacity .2s}
+.mnav{display:none}
+
+/* ===== hero ===== */
+.hero{position:relative;min-height:min(72vh,600px);overflow:hidden;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg i{position:absolute;inset:0;background-size:cover;background-position:center 60%;opacity:0;transition:opacity 1.6s ease;transform:scale(1.04)}
+.hero-bg i.on{opacity:1;animation:kb 12s ease-out forwards}
+@keyframes kb{to{transform:scale(1.12)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(255,255,255,.82) 0%,rgba(255,255,255,.35) 38%,rgba(255,255,255,0) 62%),
+  linear-gradient(90deg,rgba(255,255,255,.55),rgba(255,255,255,0) 60%)}
+.hero-main{max-width:1240px;width:100%;margin:0 auto;padding:3.2rem 1.5rem 0;display:grid;grid-template-columns:1fr auto;grid-template-areas:"pill cd" "copy cd";grid-template-rows:auto auto;column-gap:2rem;row-gap:0;align-items:start}
+.pill{grid-area:pill;justify-self:start}
+.hero-copy{grid-area:copy}
+.cd{grid-area:cd}
+.pill{display:inline-block;background:var(--green);color:#fff;font-weight:700;font-size:.95rem;padding:.3rem 1.4rem;border-radius:99px;box-shadow:0 4px 14px rgba(14,122,62,.25)}
+.h1{font-family:var(--head);font-weight:900;color:var(--green);font-size:clamp(1.7rem,4.6vw,3.3rem);line-height:1.1;letter-spacing:-.01em;margin:1rem 0 .4rem;white-space:nowrap;text-shadow:0 2px 0 rgba(255,255,255,.8),0 6px 24px rgba(255,255,255,.7)}
+.h1 span{font-size:.8em;margin:0 .05em}
+.sub{font-family:var(--head);font-weight:900;color:#124d3a;font-size:clamp(1.15rem,3vw,2.1rem);text-shadow:0 0 18px #fff,0 0 6px #fff}
+.lead{margin-top:1.2rem;max-width:34em;font-weight:500;color:#18432f;text-shadow:0 0 12px #fff,0 0 4px #fff}
+
+/* ===== countdown (HTML構造・エフェクト拡張用) ===== */
+.cd{position:relative;text-align:center;padding:.7rem .7rem .8rem;width:clamp(200px,24vw,300px);background:rgba(255,255,255,.74);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:22px;box-shadow:0 12px 36px rgba(10,60,40,.18)}
+#flower-countdown{display:block;width:min(100%,230px);height:auto;margin:0 auto}
+#flower-countdown-label{font-family:var(--head);color:var(--green-d);font-size:clamp(.85rem,1.6vw,.98rem);font-weight:900;letter-spacing:.16em;line-height:1.3;margin:0 0 .1rem}
+.cd-sub{margin-top:.5rem;display:flex;justify-content:center;gap:.5rem;font-weight:700;font-size:.85rem;color:#124d3a}
+.cd-sub span{background:#fff;padding:.25rem .7rem;border-radius:99px;font-variant-numeric:tabular-nums}
+.cd-num{display:none}
+.deco{display:none}
+.cd-fx{position:absolute;inset:-20px;pointer-events:none;overflow:visible}/* ← エフェクト用レイヤー（キラキラ等をここに追加） */
+.cd-msg{font-family:var(--head);font-weight:900;font-size:clamp(2rem,5vw,3.2rem);color:var(--green);padding:2rem 0}
+
+/* ===== quick cards ===== */
+.quick{max-width:1240px;width:100%;margin:0 auto;padding:0 1.5rem 1.8rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem}
+.qc{display:flex;gap:.9rem;align-items:center;background:rgba(255,255,255,.95);border-radius:16px;padding:.8rem;box-shadow:0 8px 28px rgba(10,60,40,.16);transition:transform .2s,box-shadow .2s}
+.qc:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(10,60,40,.22)}
+.qc-img{width:88px;height:88px;border-radius:12px;background-size:cover;background-position:center;flex:none}
+.qc h3{font-family:var(--head);font-size:1.05rem;color:#123a2a;line-height:1.3;word-break:auto-phrase}
+.qc p{font-size:.82rem;color:var(--muted);line-height:1.5;margin-top:.2rem}
+.qc-go{margin-left:auto;flex:none;width:28px;height:28px;border-radius:50%;border:1px solid #cfd8d2;display:grid;place-items:center;font-size:.8rem;color:#123a2a}
+.credit{position:absolute;right:.8rem;bottom:.6rem;font-size:.72rem;color:#fff;background:rgba(0,0,0,.45);padding:.15rem .6rem;border-radius:99px}
+.dots{position:absolute;left:50%;bottom:.7rem;transform:translateX(-50%);display:flex;gap:.4rem}
+.dots button{width:9px;height:9px;border-radius:50%;border:0;background:rgba(255,255,255,.6);cursor:pointer}
+.dots button.on{background:var(--green)}
+
+/* ===== sections ===== */
+.sec{max-width:1100px;margin:0 auto;padding:4.5rem 1.5rem}
+.sec h2{font-family:var(--head);font-size:clamp(1.6rem,3.4vw,2.2rem);color:var(--green-d);margin-bottom:.4rem;display:flex;align-items:center;gap:.7rem}
+.sec h2::before{content:"";width:34px;height:10px;border-radius:99px;background:var(--grad)}
+.sec .intro{color:var(--muted);margin-bottom:2rem;max-width:40em}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.tile{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 6px 22px rgba(10,60,40,.09)}
+.tile .ph{aspect-ratio:4/3;background-size:cover;background-position:center}
+.tile div.b{padding:1rem 1.2rem 1.3rem}
+.tile h3{font-family:var(--head);font-size:1.1rem;margin-bottom:.3rem}
+.tile p{font-size:.88rem;color:var(--muted)}
+.band{background:linear-gradient(180deg,var(--sky-l),var(--paper))}
+.info{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center}
+.tbl{background:var(--card);border-radius:16px;padding:.5rem 1.6rem;box-shadow:0 6px 22px rgba(10,60,40,.09)}
+.tbl dl{display:grid;grid-template-columns:7em 1fr;gap:.2rem 1rem;padding:1rem 0;border-bottom:1px solid #e3ebe5}
+.tbl dl:last-child{border:0}
+.tbl dt{font-weight:700;color:var(--green)}
+.tbl dt .ic{display:none}
+.info-side{text-align:center}
+.info-logo{max-width:300px;margin:0 auto 1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--grad);color:#fff;font-weight:900;padding:.9rem 2rem;border-radius:99px;box-shadow:0 8px 20px rgba(56,178,77,.35);transition:transform .2s;text-shadow:0 1px 2px rgba(0,0,0,.25)}
+.btn:hover{transform:translateY(-2px)}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news a{background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 6px 22px rgba(10,60,40,.09);display:block}
+.news img,.news .ph{aspect-ratio:16/9;width:100%;object-fit:cover;background:linear-gradient(135deg,#d8f3dc,#dff1fc)}
+.news .b{padding:.9rem 1.1rem 1.2rem}
+.news time{font-size:.74rem;color:var(--muted)}
+.news h3{font-size:.95rem;line-height:1.5;margin-top:.2rem}
+.empty{grid-column:1/-1;background:var(--card);border-radius:14px;padding:1.6rem;color:var(--muted);text-align:center}
+.ft{background:#0f3a2a;color:#cfe3d8;padding:2.5rem 1.5rem;text-align:center;font-size:.82rem}
+.ft img{height:44px;margin:0 auto 1rem;filter:brightness(0) invert(1);opacity:.9}
+.ft a{text-decoration:underline}
+
+@media(max-width:1000px){
+  .nav{display:none}.brand{margin-left:auto}
+  .hero-main{grid-template-columns:1fr;grid-template-areas:"cd" "pill" "copy";row-gap:.3rem}
+  .cd{justify-self:end;margin:0 0 .4rem}
+  .quick{grid-template-columns:repeat(2,1fr)}
+  .grid3,.news{grid-template-columns:1fr 1fr}
+  .info{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  :root{--hh:56px}
+  /* ---- header：空に溶け込む細いバー ---- */
+  .hd{background:linear-gradient(180deg,#eef8ff 0%,rgba(238,248,255,.92) 70%,rgba(238,248,255,.72));border-bottom:0;box-shadow:none}
+  .hd-in{padding:0 .85rem;gap:.4rem}
+  .hd-logo img{height:30px}
+  .brand{font-size:1.24rem;margin-left:auto}
+  .hd-menu{display:grid}
+  .mnav{display:block;position:fixed;inset:0;z-index:80;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:calc(var(--hh) + .6rem) 1.4rem 2rem;opacity:0;pointer-events:none;transition:opacity .22s}
+  .mnav.open{opacity:1;pointer-events:auto}
+  .mnav[hidden]{display:none}
+  .mnav a{display:block;font-family:var(--head);font-weight:900;font-size:1.15rem;color:#14405a;padding:.95rem .2rem;border-bottom:1px solid rgba(14,122,62,.14)}
+  .mnav a:last-child{border-bottom:0}
+  .mnav-close{position:absolute;top:calc(var(--hh) - 4px);right:.7rem;width:40px;height:40px;border:0;background:none;font-size:1.6rem;line-height:1;color:#123a2a;cursor:pointer}
+
+  /* ---- hero：空色のグラデーション＋会場写真 ---- */
+  .hero{min-height:0}
+  .hero::before{background:
+    linear-gradient(180deg,#e7f6ff 0,#e9f7ff 228px,rgba(233,247,255,.97) 262px,rgba(240,250,255,.84) 296px,rgba(248,253,255,.52) 326px,rgba(255,255,255,.18) 352px,rgba(255,255,255,0) 378px)}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:52px;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(246,250,242,0),var(--paper))}
+  .hero-main{padding:.35rem .9rem 0;column-gap:.5rem;row-gap:0}
+  .pill{font-size:.72rem;padding:.24rem .85rem;box-shadow:0 3px 10px rgba(14,122,62,.22)}
+  .h1{font-family:var(--head);font-weight:900;color:#fff;-webkit-text-stroke:2px var(--green);paint-order:stroke fill;text-shadow:0 4px 0 rgba(14,122,62,.28),0 0 20px rgba(255,255,255,.98);font-size:clamp(1.72rem,9.4vw,2.4rem);line-height:1.12;margin:.55rem 0 .35rem}
+  .sub{font-size:.98rem;text-shadow:0 0 12px #fff,0 0 5px #fff}
+  .lead{font-size:.82rem;line-height:1.9;margin:.7rem auto 0;max-width:100%;text-align:center;font-weight:500}
+
+  /* ---- カウントダウン：右上に数字だけ ---- */
+  .cd{background:none;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;width:auto;padding:0;border-radius:0;justify-self:end;margin:0 0 .2rem;text-align:right}
+  #flower-countdown-label{display:none}
+  #flower-countdown{display:block;width:clamp(98px,25.5vw,116px);height:auto;margin:-.45rem 0 0 auto}
+  .cd-num{display:block;position:relative;padding-right:.1rem}
+  .cd-num .cd-row{display:none}
+  .cd-spark{position:absolute;left:-22px;top:2px;width:26px;height:24px}
+  .cd-pre{display:block;font-family:var(--head);font-weight:900;font-size:.76rem;letter-spacing:.26em;margin-right:-.26em;color:#0b3d2a;text-shadow:0 1px 0 #fff,0 0 10px rgba(255,255,255,.95)}
+  .cd-row{display:flex;align-items:flex-end;justify-content:flex-end;gap:.18rem;margin-top:-.06rem}
+  .cd-num .cd-row{display:none}
+  .cd-num b{font-family:var(--head);font-weight:900;font-style:italic;font-size:clamp(2.9rem,13vw,3.5rem);line-height:1;color:#0e7a3e;letter-spacing:-.03em;text-shadow:0 2px 0 #fff,0 0 18px rgba(255,255,255,.95)}
+  .cd-unit{font-family:var(--head);font-weight:900;font-size:1.05rem;color:#0b3d2a;margin-bottom:.16em;text-shadow:0 1px 0 #fff}
+  .cd.is-open .cd-num,.cd.is-end .cd-num{display:none}
+  .cd-sub{margin-top:.3rem}
+
+  /* ---- 4枚のカード：写真つき2×2 ---- */
+  .quick{grid-template-columns:1fr 1fr;gap:.55rem;padding:0 .8rem 0;margin-top:7.6rem}
+  .qc{display:grid;grid-template-columns:48px 1fr auto;grid-template-areas:"img t go" "img p go";grid-template-rows:auto auto;column-gap:.42rem;align-items:center;background:rgba(255,255,255,.97);border-radius:14px;padding:.6rem .5rem;box-shadow:0 8px 22px rgba(10,60,40,.18);min-height:0}
+  .qc-img{grid-area:img;display:block;width:48px;height:48px;border-radius:10px}
+  .qc h3{grid-area:t;font-size:.78rem;line-height:1.3;letter-spacing:-.02em}
+  .qc p{grid-area:p;font-size:.6rem;line-height:1.5;margin-top:.1rem;color:#4d6359}
+  .qc-go{grid-area:go;width:17px;height:17px;font-size:.62rem;border-color:#c9d5ce}
+  .credit{position:static;display:block;margin:.7rem auto .2rem;width:max-content;background:rgba(0,0,0,.32);font-size:.64rem}
+  .dots{display:none}
+
+  /* ---- 開催概要：淡いグリーンのパネル ---- */
+  .band{background:linear-gradient(180deg,#f7fceb 0%,#eef8da 55%,#e7f5cf 100%)}
+  #info{padding:1.4rem .95rem 3.2rem;position:relative;overflow:hidden}
+  #info>h2,#info>p.intro{display:none}
+  #info .info{grid-template-columns:102px 1fr;column-gap:.8rem;row-gap:.2rem;align-items:center}
+  #info .tbl{background:none;box-shadow:none;border-radius:0;padding:0 0 0 .8rem;border-left:1px solid rgba(14,122,62,.22)}
+  #info .tbl dl{grid-template-columns:1fr;gap:0;padding:.22rem 0;border:0}
+  #info .tbl dl:first-child{display:none}
+  #info .tbl dt{font-size:.7rem;color:#0e7a3e;display:flex;align-items:center;gap:.28rem;line-height:1.4}
+  #info .tbl dt .ic{width:13px;height:13px;flex:none;display:inline-block}
+  #info .tbl dd{font-size:.78rem;font-weight:700;line-height:1.45;color:#17332a;white-space:nowrap}
+  #info .info-side{display:contents}
+  #info .info-logo{grid-column:1;grid-row:1;width:100%;max-width:102px;margin:0;align-self:center}
+  #info .btn{grid-column:1/-1;grid-row:2;width:100%;justify-content:center;margin-top:1.1rem;padding:.95rem 1rem;font-size:1rem;border-radius:999px;background:linear-gradient(96deg,#33c7e9 0%,#2ec26a 52%,#ee5fa6 100%);box-shadow:0 10px 24px rgba(47,191,107,.35)}
+  .deco{display:block;position:absolute;bottom:-14px;width:74px;height:auto;opacity:.85;pointer-events:none;filter:drop-shadow(0 4px 10px rgba(10,60,40,.12))}
+  .deco-l{left:-18px;transform:rotate(-18deg)}
+  .deco-r{right:-16px;transform:rotate(14deg)}
+
+  .sec{padding:2.6rem 1.1rem}
+  .grid3{gap:1.1rem}
+  .grid3,.news{grid-template-columns:1fr}
+  .tile .ph{aspect-ratio:16/10}
+  .tile .b{padding:.9rem 1rem 1.1rem}
+  .tile h3{font-size:1rem}
+  .tile p{font-size:.86rem}
+  .tbl dl{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .hero-bg i{transform:none}
+}
+</style>
+<style>
+html.locked,html.locked body{overflow:hidden}
+#gate{position:fixed;inset:0;z-index:9999;background:linear-gradient(180deg,#eef8ff,#f4fbe9);display:grid;place-items:center;padding:24px;font-family:'Noto Sans JP',sans-serif}
+#gate .box{width:min(340px,100%);background:#fff;border-radius:20px;padding:26px 22px;box-shadow:0 16px 40px rgba(10,60,40,.15);text-align:center}
+#gate img{width:190px;margin:0 auto 14px}
+#gate p{font-size:.86rem;color:#4d6359;line-height:1.7;margin-bottom:14px}
+#gate input{width:100%;padding:.8rem 1rem;border:1px solid #cfdcd2;border-radius:12px;font-size:1rem;text-align:center;outline:none}
+#gate input:focus{border-color:#0e7a3e;box-shadow:0 0 0 3px rgba(14,122,62,.15)}
+#gate button{margin-top:12px;width:100%;padding:.9rem;border:0;border-radius:999px;background:linear-gradient(96deg,#33c7e9,#2ec26a 52%,#ee5fa6);color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
+#gate .err{color:#c0264a;font-size:.8rem;min-height:1.2em;margin-top:8px}
+</style>
+
+<style>
+/* ===== パビリオンページ ===== */
+.pv-hero{position:relative;min-height:min(58vh,470px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;background:#0d2a1e}
+.pv-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.pv-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,30,20,.15) 0%,rgba(6,30,20,.15) 35%,rgba(6,30,20,.82) 100%)}
+.pv-hero .in{max-width:1100px;margin:0 auto;padding:0 1.5rem 2.2rem;color:#fff;width:100%}
+.pv-hero .tag{display:inline-block;background:rgba(255,255,255,.92);color:var(--green-d);font-weight:700;font-size:.8rem;padding:.28rem 1rem;border-radius:99px;margin-bottom:.8rem}
+.pv-hero h1{font-family:var(--head);font-size:clamp(1.8rem,5vw,3rem);line-height:1.25;letter-spacing:.01em;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.pv-hero .theme{font-family:var(--head);font-size:clamp(1rem,2.6vw,1.3rem);font-weight:700;margin-top:.5rem;color:#eafbe9}
+.pv-hero .by{font-size:.84rem;opacity:.85;margin-top:.7rem}
+.lead-box{max-width:1100px;margin:0 auto;padding:2.6rem 1.5rem 0}
+.lead-box p{color:var(--text);font-size:1.02rem;max-width:46em}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+.fact{background:var(--card);border:1px solid rgba(14,122,62,.14);border-radius:16px;padding:1.1rem 1.2rem}
+.fact dt{font-size:.78rem;font-weight:700;color:var(--green);letter-spacing:.04em;margin-bottom:.25rem}
+.fact dd{font-size:.98rem;line-height:1.65}
+.feat{display:grid;gap:2.2rem;margin-top:1rem}
+.feat article{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.6rem;align-items:center}
+.feat article:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.feat article:nth-child(even) figure{order:2}
+.feat figure{margin:0;border-radius:16px;overflow:hidden;background:#e8f2e6;box-shadow:0 10px 28px rgba(12,60,38,.12)}
+.feat img{width:100%;height:100%;object-fit:cover;display:block}
+.feat h3{font-family:var(--head);font-size:clamp(1.15rem,2.4vw,1.4rem);color:var(--green-d);margin-bottom:.5rem}
+.feat p{color:var(--text);font-size:.96rem}
+.feat .note{display:inline-block;margin-top:.6rem;font-size:.78rem;color:var(--muted)}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+.strip.one{grid-template-columns:minmax(0,640px)}
+.strip figure{margin:0;border-radius:14px;overflow:hidden;background:#e8f2e6}
+.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.strip figcaption{font-size:.8rem;color:var(--muted);padding:.6rem .8rem .8rem}
+.links{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.links a{display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.2rem;border-radius:99px;border:1.5px solid rgba(14,122,62,.35);font-weight:700;font-size:.9rem;color:var(--green-d);min-height:44px}
+.links a:hover{background:rgba(14,122,62,.07)}
+.pv-credit{width:100%;max-width:1100px;margin:0 auto;padding:0 1.5rem 1.6rem;font-size:.78rem;color:var(--muted);overflow-wrap:anywhere}
+.pv-credit p{margin-top:.2rem;max-width:100%}
+.pv-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;margin-top:1.8rem}
+.pv-card{display:block;background:var(--card);border-radius:18px;overflow:hidden;border:1px solid rgba(14,122,62,.14);box-shadow:0 8px 24px rgba(12,60,38,.08);transition:transform .2s,box-shadow .2s}
+.pv-card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(12,60,38,.14)}
+.pv-card .ph{aspect-ratio:16/9;background:#dfeee0;overflow:hidden}
+.pv-card img{width:100%;height:100%;object-fit:cover;display:block}
+.pv-card .b{padding:1.1rem 1.2rem 1.3rem}
+.pv-card h3{font-family:var(--head);font-size:1.1rem;color:var(--green-d);margin-bottom:.35rem}
+.pv-card p{font-size:.86rem;color:var(--muted)}
+.pv-card.soon{cursor:default;opacity:.72}
+.pv-card.soon:hover{transform:none;box-shadow:0 8px 24px rgba(12,60,38,.08)}
+.pv-card .badge{display:inline-block;margin-top:.6rem;font-size:.72rem;font-weight:700;padding:.2rem .7rem;border-radius:99px;background:rgba(14,122,62,.12);color:var(--green-d)}
+@media(max-width:768px){
+  .facts,.pv-list{grid-template-columns:1fr}
+  .feat article,.feat article:nth-child(even){grid-template-columns:1fr}
+  .feat article:nth-child(even) figure{order:0}
+  .strip{grid-template-columns:1fr}
+  .lead-box,.pv-credit{padding-left:1.1rem;padding-right:1.1rem}
+}
+</style>
+
+</head>
+<body>
+<div id="gate">
+  <form class="box" id="gateForm">
+    <img src="logo_expo.svg" alt="GREEN×EXPO 2027">
+    <p>このページは関係者向けの限定公開です。<br>1月8日0時から一般公開します。<br>パスワードを入れてください。</p>
+    <input id="gatePass" type="password" inputmode="text" autocomplete="current-password" placeholder="パスワード" aria-label="パスワード">
+    <button type="submit">ひらく</button>
+    <div class="err" id="gateErr"></div>
+  </form>
+</div>
+<script>
+(function(){
+  var gate=document.getElementById('gate');
+  if(!gate)return;
+  // 一般公開は 2027-01-08 00:00 JST
+  var OPEN_AT = new Date('2027-01-08T00:00:00+09:00').getTime();
+  function unlock(){
+    gate.remove();
+    var m=document.querySelector('meta[name="robots"]');
+    if(m)m.remove();
+  }
+  if(Date.now()>=OPEN_AT){unlock();return;}
+  if(sessionStorage.getItem('expo2027-ok')==='1'){unlock();return;}
+  document.documentElement.classList.add('locked');
+  var f=document.getElementById('gateForm'),p=document.getElementById('gatePass'),e=document.getElementById('gateErr');
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    if(p.value.trim()==='ankatsu'){sessionStorage.setItem('expo2027-ok','1');document.documentElement.classList.remove('locked');gate.remove();}
+    else{e.textContent='パスワードが違います';p.value='';p.focus();}
+  });
+  p.focus();
+})();
+</script>
+<header class="hd">
+  <div class="hd-in">
+    <a class="hd-logo" href="index.html" aria-label="GREEN×EXPO 2027 YOKOHAMA JAPAN">
+      <img src="logo_expo.svg" alt="GREEN×EXPO 2027 YOKOHAMA JAPAN">
+    </a>
+    <nav class="nav" aria-label="特集内メニュー">
+      <a href="index.html">特集トップ</a>
+      <a href="pavilions.html" aria-current="page">パビリオン</a>
+      <a href="index.html#highlights">見どころ</a>
+      <a href="index.html#info">開催概要</a>
+      <a href="index.html#news">最新情報</a>
+    </nav>
+    <a class="brand" href="https://ankatsu-sumoto.com/" aria-label="アンカツ＋ トップへ">アンカツ<b>＋</b></a>
+    <button class="hd-menu" id="menuBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <button class="mnav-close" id="mnavClose" aria-label="メニューを閉じる">&times;</button>
+  <a href="index.html">特集トップ</a>
+  <a href="pavilions.html">パビリオン</a>
+  <a href="index.html#highlights">見どころ</a>
+  <a href="index.html#info">開催概要</a>
+  <a href="index.html#news">最新情報</a>
+</div>
+<main id="top">
+<section class="pv-hero">
+  <img src="img/pavilions/meiji-exterior.jpg" alt="ORAGA VILLAGE 未来のふるさとの外観パース。カールおじさんの大きな顔が入口になっている">
+  <div class="in">
+    <span class="tag">パビリオン紹介</span>
+    <h1>ORAGA VILLAGE<br>未来のふるさと</h1>
+    <p class="theme">再生（Regenerative）</p>
+    <p class="by">出展者：明治グループ（明治ホールディングス）／農と食ビレッジへのテーマ営業出店</p>
+  </div>
+</section>
+
+<div class="lead-box">
+  <p>スナック菓子「カール」のキャラクター、カールおじさんが暮らす里山「おらが村」をモチーフにした展示です。日本の原風景である里山の空間で、農業、自然、原料、商品パッケージなど、さまざまな領域における「再生」に向けた取り組みを、展示と体験を通じて紹介します。</p>
+  <div class="facts">
+    <div class="fact"><dl><dt>パビリオン名</dt><dd>ORAGA VILLAGE 未来のふるさと</dd></dl></div>
+    <div class="fact"><dl><dt>出展者</dt><dd>明治グループ（明治ホールディングス）</dd></dl></div>
+    <div class="fact"><dl><dt>テーマ</dt><dd>再生（Regenerative）／農と食ビレッジへのテーマ営業出店</dd></dl></div>
+    <div class="fact"><dl><dt>入場</dt><dd>完全予約制（変更の可能性があります）</dd></dl></div>
+  </div>
+</div>
+
+<section class="sec" id="highlights">
+  <h2>見どころ</h2>
+  <p class="intro">里山の入り口から、映像・ジオラマ・売店まで、ひと続きの「おらが村」になっています。</p>
+  <div class="feat">
+    <article>
+      <figure><img src="img/pavilions/meiji-front.jpg" alt="ORAGA VILLAGE の正面パース。トウモロコシのゲートとカールおじさんの入口" loading="lazy"></figure>
+      <div>
+        <h3>カールおじさんの口から、おらが村へ</h3>
+        <p>入口は巨大なカールおじさんの顔。迎えるのはカールでおなじみのトウモロコシのゲートで、植え付け時は小さな苗が、育つと高さ1.5〜1.8mほどになります。敷地にはシンボルツリーのナンジャモンジャの木と柿の木も植えられます。</p>
+      </div>
+    </article>
+    <article>
+      <figure><img src="img/pavilions/meiji-market-front.jpg" alt="館内の展示エリア。キャラクターのパネルが並ぶ「もっと、わカール おらがギャラリー」" loading="lazy"></figure>
+      <div>
+        <h3>館内の映像展示「サトヤママッピング」とギャラリー</h3>
+        <p>高さ約5mのカールおじさん像と、牛乳パック・チョコレートを模した立体にアニメーションを映す「カールおじさんの大冒険 サトヤママッピング」（上映は約12分・2026年12月7日発表）。「もっと、わカール おらがギャラリー」では、生乳やカカオ、微生物など明治グループの事業を支える自然の恵みと、未来につなぐ取り組みを映像で紹介します。ジオラマ「こもれびの森ツアー」は熊本の自然保全区がテーマで、トロッコに載せたカメラを通して四季の移ろいや生きものの姿を見ます。</p>
+      </div>
+    </article>
+    <article>
+      <figure><img src="img/pavilions/meiji-market-pull.jpg" alt="サトヤマルシェの店内イメージ" loading="lazy"></figure>
+      <div>
+        <h3>おみやげ「サトヤマルシェ」とキッチンカー「おらが食堂」</h3>
+        <p>サトヤマルシェでは、再生型農業の牧場の生乳を使ったチーズや、アグロフォレストリーのカカオを使った菓子、アップサイクルのアイテム、カールおじさんマークのグッズなどを販売予定。キッチンカー「おらが食堂」では、明治グループの商品を使ったメニューや鹿肉のジビエホットドッグなどを提供します。</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <h2>おらが村のもの</h2>
+  <p class="intro">売店のグッズ、キッチンカーのメニュー、スタッフユニフォームを紹介します。</p>
+  <div class="strip">
+    <figure><img src="img/pavilions/meiji-goods.jpg" alt="カールおじさんマークのバッグ" loading="lazy"><figcaption>カールおじさんマークのバッグ（物販）</figcaption></figure>
+    <figure><img src="img/pavilions/meiji-food.jpg" alt="キッチンカーのホットドッグ" loading="lazy"><figcaption>おらが食堂のホットドッグ</figcaption></figure>
+    <figure><img src="img/pavilions/meiji-uniform.jpg" alt="半纏ともんぺのスタッフユニフォーム" loading="lazy"><figcaption>もんぺの七宝柄（アップ）</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <h2>「土に還る」ユニフォーム</h2>
+  <p class="intro" style="margin-bottom:1rem">スタッフユニフォームは、明治ホールディングスとダイイチが共同制作しました。日本の伝統的な作業着である半纏（はんてん）ともんぺを採用し、柄には円が連鎖する七宝柄をあしらっています。植物由来の生分解性素材を使い、役目を終えた後は回収されて堆肥として土に還る仕組みです。</p>
+  <div class="strip one" style="margin-top:0">
+    <figure><img src="img/pavilions/meiji-uniform2.jpg" alt="ユニフォームの発表資料" loading="lazy"><figcaption>「土に還る」ユニフォーム（2026年11月27日発表）</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <h2>公式情報</h2>
+  <p class="intro" style="margin-bottom:0">展示の詳細や予約の方法は、公式サイトで順次案内されます。最新の情報は公式サイトでご確認ください。</p>
+  <div class="links">
+    <a href="https://www.meiji.com/sustainability/greenexpo2027/" target="_blank" rel="noopener">明治グループ 特設サイト ↗</a>
+    <a href="https://www.meiji.com/pdf/news/2026/261207_01.pdf" target="_blank" rel="noopener">ニュースリリース（2026年12月7日） ↗</a>
+    <a href="https://www.un-daiichi.co.jp/" target="_blank" rel="noopener">ダイイチ ↗</a>
+  </div>
+</section>
+
+<div class="pv-credit">
+  <p>画像提供：明治グループ（クレジット表記は先方の指定を確認中）</p>
+  <p>掲載内容は2026年12月時点で公表されている情報にもとづいています。内容は変更される場合があります。</p>
+</div>
+</main>
+<footer class="ft">
+  <img src="logo_expo.svg" alt="">
+  <p><a href="pavilions.html">パビリオン一覧へ</a>　／　<a href="index.html">特集トップへ戻る</a></p>
+  <p style="margin-top:.4rem;opacity:.7">© アンカツ城下町洲本「生涯活躍のまち」の特区にしたい会</p>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),m=document.getElementById('mnav'),c=document.getElementById('mnavClose');
+  if(!b||!m)return;
+  function open(v){
+    if(v){m.hidden=false;requestAnimationFrame(function(){m.classList.add('open')})}
+    else{m.classList.remove('open');setTimeout(function(){if(!m.classList.contains('open'))m.hidden=true},220)}
+    b.setAttribute('aria-expanded',v?'true':'false');
+  }
+  b.addEventListener('click',function(){open(m.hidden)});
+  c&&c.addEventListener('click',function(){open(false)});
+  m.addEventListener('click',function(e){if(e.target.closest('a'))open(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)open(false)});
+})();
+</script>
+</body>
+</html>
