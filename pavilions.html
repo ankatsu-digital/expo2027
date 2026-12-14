@@ -220,7 +220,8 @@ html.locked,html.locked body{overflow:hidden}
 <style>
 /* ===== パビリオンページ ===== */
 .pv-hero{position:relative;min-height:min(58vh,470px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;background:#0d2a1e}
-.pv-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.pv-hero picture{position:absolute;inset:0;display:block;z-index:-2}
+.pv-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
 .pv-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,30,20,.15) 0%,rgba(6,30,20,.15) 35%,rgba(6,30,20,.82) 100%)}
 .pv-hero .in{max-width:1100px;margin:0 auto;padding:0 1.5rem 2.2rem;color:#fff;width:100%}
 .pv-hero .tag{display:inline-block;background:rgba(255,255,255,.92);color:var(--green-d);font-weight:700;font-size:.8rem;padding:.28rem 1rem;border-radius:99px;margin-bottom:.8rem}
@@ -264,6 +265,12 @@ html.locked,html.locked body{overflow:hidden}
 .pv-card.soon:hover{transform:none;box-shadow:0 8px 24px rgba(12,60,38,.08)}
 .pv-card .badge{display:inline-block;margin-top:.6rem;font-size:.72rem;font-weight:700;padding:.2rem .7rem;border-radius:99px;background:rgba(14,122,62,.12);color:var(--green-d)}
 @media(max-width:768px){
+  .pv-hero{display:block;min-height:0;aspect-ratio:auto!important}
+  .pv-hero picture{position:static;inset:auto}
+  .pv-hero img{position:static;width:100%;height:auto;object-fit:contain}
+  .pv-hero::after{display:none}
+  .pv-hero .in{background:#0d2a1e;padding:1.1rem 1.2rem 1.5rem}
+  .pv-hero h1{font-size:clamp(1.5rem,6.6vw,2rem);text-shadow:none}
   .facts,.pv-list{grid-template-columns:1fr}
   .feat article,.feat article:nth-child(even){grid-template-columns:1fr}
   .feat article:nth-child(even) figure{order:0}
@@ -348,6 +355,14 @@ html.locked,html.locked body{overflow:hidden}
       <div class="b">
         <h3>ORAGA VILLAGE 未来のふるさと</h3>
         <p>出展者：明治グループ（明治ホールディングス）／テーマ「再生（Regenerative）」。カールおじさんが暮らす里山「おらが村」をモチーフに、農業・自然・原料の再生を展示と体験で紹介します。</p>
+        <span class="badge">公開中</span>
+      </div>
+    </a>
+    <a class="pv-card" href="pavilion-null4.html">
+      <div class="ph"><img src="img/pavilions/null4-hero.jpg" alt="null⁴（テトラヌル）の昼のイメージ。花畑に4つの鏡面体が立つ" loading="lazy"></div>
+      <div class="b">
+        <h3>null⁴（テトラヌル）</h3>
+        <p>プロデュース：落合陽一／SATOYAMA Village（里山ビレッジ）。4つの回転する鏡の生命彫刻が、花と空と人を映し込みながら風景をつくります。</p>
         <span class="badge">公開中</span>
       </div>
     </a>
