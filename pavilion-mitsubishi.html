@@ -220,7 +220,8 @@ html.locked,html.locked body{overflow:hidden}
 <style>
 /* ===== パビリオンページ ===== */
 .pv-hero{position:relative;min-height:min(58vh,470px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;background:#0d2a1e}
-.pv-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.pv-hero picture{position:absolute;inset:0;display:block;z-index:-2}
+.pv-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
 .pv-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,30,20,.15) 0%,rgba(6,30,20,.15) 35%,rgba(6,30,20,.82) 100%)}
 .pv-hero .in{max-width:1100px;margin:0 auto;padding:0 1.5rem 2.2rem;color:#fff;width:100%}
 .pv-hero .tag{display:inline-block;background:rgba(255,255,255,.92);color:var(--green-d);font-weight:700;font-size:.8rem;padding:.28rem 1rem;border-radius:99px;margin-bottom:.8rem}
@@ -243,6 +244,7 @@ html.locked,html.locked body{overflow:hidden}
 .feat p{color:var(--text);font-size:.96rem}
 .feat .note{display:inline-block;margin-top:.6rem;font-size:.78rem;color:var(--muted)}
 .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+.strip.one{grid-template-columns:minmax(0,640px)}
 .strip figure{margin:0;border-radius:14px;overflow:hidden;background:#e8f2e6}
 .strip img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .strip figcaption{font-size:.8rem;color:var(--muted);padding:.6rem .8rem .8rem}
@@ -263,6 +265,9 @@ html.locked,html.locked body{overflow:hidden}
 .pv-card.soon:hover{transform:none;box-shadow:0 8px 24px rgba(12,60,38,.08)}
 .pv-card .badge{display:inline-block;margin-top:.6rem;font-size:.72rem;font-weight:700;padding:.2rem .7rem;border-radius:99px;background:rgba(14,122,62,.12);color:var(--green-d)}
 @media(max-width:768px){
+  .pv-hero{min-height:min(64vh,540px)}
+  .pv-hero img{object-position:center 50%}
+  .pv-hero h1{font-size:clamp(1.6rem,7vw,2.2rem)}
   .facts,.pv-list{grid-template-columns:1fr}
   .feat article,.feat article:nth-child(even){grid-template-columns:1fr}
   .feat article:nth-child(even) figure{order:0}
@@ -331,7 +336,7 @@ html.locked,html.locked body{overflow:hidden}
 </div>
 <main id="top">
 <section class="pv-hero">
-  <img src="img/pavilions/mitsubishi-exterior.jpg" alt="三菱みんなの未来館の外観パース。曲面の屋根と緑に囲まれた入口">
+  <picture><source media="(max-width:768px)" srcset="img/pavilions/mitsubishi-hero-m.jpg"><img src="img/pavilions/mitsubishi-exterior.jpg" alt="三菱みんなの未来館の外観パース。木の格子の外壁と緑に囲まれた入口"></picture>
   <div class="in">
     <span class="tag">パビリオン紹介</span>
     <h1>三菱みんなの未来館</h1>
